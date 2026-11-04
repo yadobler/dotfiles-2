@@ -35,12 +35,12 @@
   swapDevices = [ 
     { 
       device = "/dev/disk/by-partlabel/swap";
-      priority = 100; # Primary swap & target for hibernation
+      priority = 10; 
     }
     {
       device = "/var/lib/swapfile";
       size = 16384; 
-      priority = 10; # Emergency overflow to keep the partition roomy
+      priority = 100; 
     }
   ];
   boot = {
