@@ -7,9 +7,9 @@
     ./modules/vscode.nix
     ./modules/nautilus.nix
     ./modules/qemu.nix
-    ./modules/spotify.nix
     ./modules/niri.nix
 
+    #./modules/spotify.nix
     #./modules/hyprland.nix
     #./modules/nvim 
     #./modules/binja
@@ -85,18 +85,27 @@
   fonts = {
     fontDir.enable = true;
     packages = with pkgs; [
+      corefonts              # Native Georgia, Arial, Times New Roman, Verdana, etc.
+      gyre-fonts             # Provides TeX Gyre Adventor (Century Gothic clone)
       noto-fonts
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
       noto-fonts-color-emoji
       jetbrains-mono
     ] ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
+
     fontconfig = {
       defaultFonts = {
         serif = [ "Noto Serif" ];
         sansSerif = [ "Noto Sans" ];
-        monospace = [ "JetBrains Nerd Font Mono" ];
+        monospace = [ "JetBrainsMono Nerd Font Mono" ];
         emoji = [ "Noto Color Emoji" ];
+      };
+
+      aliases = {
+        "Century Gothic" = { prefer = [ "TeX Gyre Adventor" ]; };
+        "MS Gothic" = { prefer = [ "Noto Sans CJK JP" ]; };
+        "MS PGothic" = { prefer = [ "Noto Sans CJK JP" ]; };
       };
     };
   };
