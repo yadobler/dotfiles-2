@@ -30,6 +30,10 @@
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
     };
+    pano-scrobbler = {
+      url = "github:kawaiiDango/pano-scrobbler-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = { self, nixpkgs, nixpkgs-stable, ...} @inputs:

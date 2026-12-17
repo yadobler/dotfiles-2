@@ -8,6 +8,7 @@
     ./modules/nautilus.nix
     ./modules/qemu.nix
     ./modules/niri.nix
+    ./modules/youtube_music.nix
 
     #./modules/spotify.nix
     #./modules/hyprland.nix
