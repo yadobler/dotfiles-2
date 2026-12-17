@@ -269,6 +269,26 @@
         "type": "github"
       }
     },
+    "pano-scrobbler": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796224469,
+        "narHash": "sha256-YFgKFMWTdKhRwvuRdfDDI++pUfdEBmiFfmXvXg+e990=",
+        "owner": "kawaiiDango",
+        "repo": "pano-scrobbler-flake",
+        "rev": "aeb53b97a34b955f3f43007bff017f73cee42056",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kawaiiDango",
+        "repo": "pano-scrobbler-flake",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "binja": "binja",
@@ -276,6 +296,7 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "nixvim": "nixvim",
         "oxocarbon": "oxocarbon",
+        "pano-scrobbler": "pano-scrobbler",
         "spicetify-nix": "spicetify-nix",
         "tinted-theming": "tinted-theming",
         "wkeys": "wkeys"

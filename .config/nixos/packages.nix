@@ -102,12 +102,16 @@
         monospace = [ "JetBrainsMono Nerd Font Mono" ];
         emoji = [ "Noto Color Emoji" ];
       };
-
-      aliases = {
-        "Century Gothic" = { prefer = [ "TeX Gyre Adventor" ]; };
-        "MS Gothic" = { prefer = [ "Noto Sans CJK JP" ]; };
-        "MS PGothic" = { prefer = [ "Noto Sans CJK JP" ]; };
-      };
+ 
+      localConf = ''
+        <?xml version="1.0"?>
+        <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+        <fontconfig>
+          <alias><family>Century Gothic</family><prefer><family>TeX Gyre Adventor</family></prefer></alias>
+          <alias><family>MS Gothic</family><prefer><family>Noto Sans CJK JP</family></prefer></alias>
+          <alias><family>MS PGothic</family><prefer><family>Noto Sans CJK JP</family></prefer></alias>
+        </fontconfig>
+      '';
     };
   };
 }

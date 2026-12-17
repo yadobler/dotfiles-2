@@ -181,6 +181,7 @@ spawn-at-startup "~/.config/scripts/start_ime.sh"
 spawn-at-startup "Telegram"
 spawn-at-startup "gio" "launch" "/home/yukna/.local/share/applications/whatsapp.desktop"
 spawn-at-startup "gio" "launch" "/home/yukna/.local/share/applications/nusmail.desktop"
+spawn-at-startup "pano-scrobbler"
 spawn-at-startup "swaybg" "-i" "/home/yukna/Pictures/wallpaper.jpg" "-m" "fill"
 spawn-at-startup "waybar" // differ startup so that scripts can be loaded
 // spawn-at-startup "pw-play" "~/.config/scripts/assets/oxp.wav"
